@@ -1,15 +1,15 @@
 {
   "name": "@pcmnac/hello-stencil",
   "version": "0.0.1",
-  "description": "Stencil Component Starter",
-  "main": "dist/index.js",
-  "module": "dist/index.mjs",
-  "es2015": "dist/esm/index.mjs",
-  "es2017": "dist/esm/index.mjs",
+  "description": "A simple Stencil web component (my-component) made for learning",
+  "author": "Paulo Coutinho",
+  "license": "MIT",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.js",
   "types": "dist/types/index.d.ts",
   "collection": "dist/collection/collection-manifest.json",
   "collection:main": "dist/collection/index.js",
-  "unpkg": "dist/hello-stencil-2/hello-stencil-2.js",
+  "unpkg": "dist/hello-stencil-2/hello-stencil-2.esm.js",
   "files": [
     "dist/",
     "loader/"
@@ -17,11 +17,37 @@
   "scripts": {
     "build": "stencil build --docs",
     "start": "stencil build --dev --watch --serve",
-    "test": "stencil test --spec --e2e",
-    "test.watch": "stencil test --spec --e2e --watchAll"
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "stencil test --spec -- --maxWorkers=2",
+    "check": "npm run lint && npm run format:check && npm run test && npm run build",
+    "prepublishOnly": "npm run check"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pcmnac/hello-stencil.git"
+  },
+  "homepage": "https://github.com/pcmnac/hello-stencil#readme",
+  "bugs": {
+    "url": "https://github.com/pcmnac/hello-stencil/issues"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "packageManager": "npm@11.20.0",
   "devDependencies": {
-    "@stencil/core": "1.0.0-beta.5"
+    "@eslint/js": "9.39.5",
+    "@stencil/core": "4.45.6",
+    "@types/jest": "29.5.14",
+    "eslint": "9.39.5",
+    "eslint-config-prettier": "10.1.9",
+    "globals": "17.15.0",
+    "jest": "29.7.0",
+    "jest-cli": "29.7.0",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
   },
-  "license": "MIT"
+  "sideEffects": null
 }

@@ -1,0 +1,8 @@
+dist
+www
+loader
+.stencil
+coverage
+package-lock.json
+src/components.d.ts
+src/components/*/readme.md

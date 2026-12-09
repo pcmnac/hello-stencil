@@ -1,6 +1,10 @@
-
+:host {
+  display: block;
+}
 
 .my-component {
+  margin: 0;
   font-weight: bold;
-  color: cornflowerblue;
+  /* Contrast ratio against white is above 4.5:1 (WCAG AA); cornflowerblue was around 3:1. */
+  color: #1d4ed8;
 }
