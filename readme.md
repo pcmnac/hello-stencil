@@ -74,6 +74,10 @@ Stencil's integrated test runner is deprecated and will be removed in Stencil 5 
 - **Dependabot** (`.github/dependabot.yml`) bumps everything weekly with a 3-day cooldown.
 - `npm audit` runs in CI and fails on high or critical advisories (`audit-level=high`); one moderate `glob` advisory (GHSA-c6wh-w8c3-cv3g) remains, pulled in by Jest 29 for the test runner (dev only; no fix without a breaking Jest downgrade).
 
+## Documentation
+
+[AGENTS.md](./AGENTS.md) (guide for coding agents), [docs/adr](./docs/adr/README.md) (decision records) and [CONTRIBUTING.md](./CONTRIBUTING.md).
+
 ## Security
 
 See [SECURITY.md](./SECURITY.md).
