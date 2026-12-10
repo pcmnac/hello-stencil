@@ -14,7 +14,7 @@ The repo had no CI. Pins (0002) only help if something checks and moves them in 
 - Every `uses:` is pinned by full commit SHA with a `# vX.Y.Z` comment.
 - No deploy or publish job and no secrets in CI.
 - `dependabot.yml` covers `npm` and `github-actions`: weekly on Monday, 3-day cooldown (7 days for npm majors), `⬆️` commit prefix, `dependencies` label, minor and patch updates grouped, and `eslint` with `@eslint/js` grouped together.
-- Semver-major updates of `jest`, `jest-cli` and `@types/jest` are ignored as a deliberate pin (see 0001).
+- Semver-major updates of `jest`, `jest-cli`, `@types/jest` and `typescript` are ignored as a deliberate pin (see 0001).
 - The default branch was renamed to `main` (2026-12-09).
 
 ## Consequences
